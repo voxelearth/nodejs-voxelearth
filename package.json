@@ -1,0 +1,29 @@
+{
+  "name": "voxel-earth",
+  "version": "1.0.0",
+  "description": "Download Google Earth 3D tiles and convert them to voxel data using Node.js",
+  "main": "run_pipeline.js",
+  "type": "module",
+  "scripts": {
+    "start": "node run_pipeline.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "voxel",
+    "google-earth",
+    "3d-tiles",
+    "voxelization",
+    "geocoding"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "draco3d": "^1.5.7",
+    "jpeg-js": "^0.4.4",
+    "p-queue": "^9.0.0",
+    "sharp": "^0.34.5",
+    "three": "^0.160.0",
+    "yargs": "^18.0.0"
+  }
+}
